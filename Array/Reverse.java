@@ -33,6 +33,6 @@ public class Reverse {
         Arrays.sort(array);
         int key = sc.nextInt();
         System.out.println(Arrays.binarySearch(array, key));
-
+        sc.close();
     }
 }
